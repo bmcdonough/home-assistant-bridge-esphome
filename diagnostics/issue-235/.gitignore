@@ -1,0 +1,3 @@
+# Flash dumps contain Wi-Fi and MQTT credentials.
+flash-*.bin
+flash-*.bin.sha256
